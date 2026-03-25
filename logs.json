@@ -1,0 +1,65 @@
+{
+  "_index": "kafka-log",
+  "_type": "_doc",
+  "_id": "1tzHAJ0B-PwcAtoEsCta",
+  "_version": 1,
+  "_score": 1,
+  "_source": {
+    "request_id": 11014,
+    "process.serviceName": "PokemonBattleKafkaProd",
+    "level": "error",
+    "message": "Неверное значение, только win, lose или пустое значение(battle_result)",
+    "context": {
+      "kafka_message": {
+        "trainer_id": 52296,
+        "battle_result": "wan"
+      }
+    },
+    "startTimeMillis": "2026-03-18T14:49:40.056519+03:00",
+    "trace": "kafka_app.py 212 строчка"
+  },
+  "fields": {
+    "process.serviceName.keyword": [
+      "PokemonBattleKafkaProd"
+    ],
+    "startTimeMillis": [
+      "2026-03-18T11:49:40.056Z"
+    ],
+    "level": [
+      "error"
+    ],
+    "context.kafka_message.trainer_id.keyword": [
+      "52296"
+    ],
+    "message": [
+      "Неверное значение, только win, lose или пустое значение(battle_result)"
+    ],
+    "context.kafka_message.battle_result.keyword": [
+      "wan"
+    ],
+    "context.kafka_message.trainer_id": [
+      "52296"
+    ],
+    "trace": [
+      "kafka_app.py 212 строчка"
+    ],
+    "context.kafka_message.battle_result": [
+      "wan"
+    ],
+    "trace.keyword": [
+      "kafka_app.py 212 строчка"
+    ],
+    "level.keyword": [
+      "error"
+    ],
+    "process.serviceName": [
+      "PokemonBattleKafkaProd"
+    ],
+    "message.keyword": [
+      "Неверное значение, только win, lose или пустое значение(battle_result)"
+    ],
+    "request_id": [
+      11014
+    ]
+  }
+}
